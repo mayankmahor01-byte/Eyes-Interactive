@@ -97,6 +97,7 @@ dependencies {
 
     // LSPosed / YukiHook Framework
     implementation(platform(libs.yukihook.bom))
+    ksp(platform(libs.yukihook.bom))
     implementation(libs.yukihook.core)
     implementation(libs.yukihook.runtime.xposed82)
     implementation(libs.yukihook.extension.kavaref)
