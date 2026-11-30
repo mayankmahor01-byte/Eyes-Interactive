@@ -3,12 +3,13 @@ package com.mayank.eyesinteractive.hook
 import android.graphics.drawable.Drawable
 import android.view.View
 import android.widget.TextView
+import com.highcapable.kavaref.KavaRef.Companion.resolve
 import com.highcapable.yukihookapi.annotation.xposed.YukiHookXposed82Entry
-import com.highcapable.yukihookapi.api.entity.YukiHookXposedModule
-import com.highcapable.yukihookapi.extension.kavaref.resolve
+import com.highcapable.yukihookapi.extension.kavaref.*
 import com.highcapable.yukihookapi.hook.factory.configs
 import com.highcapable.yukihookapi.hook.factory.encase
 import com.highcapable.yukihookapi.hook.param.PackageParam
+import com.highcapable.yukihookapi.hook.xposed.proxy.YukiHookXposedModule
 import com.mayank.eyesinteractive.BuildConfig
 import com.mayank.eyesinteractive.data.SettingsRepository
 import com.mayank.eyesinteractive.ui.theme.LiveIconStyle
