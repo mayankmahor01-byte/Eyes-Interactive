@@ -1,18 +1,20 @@
-package com.example.eyesinteractive // <-- Yahan apna original package name hi rehne dein
+package com.mayank.eyesinteractive
 
 import com.highcapable.yukihookapi.annotation.xposed.InjectYukiHookWithXposed
-import com.highcapable.yukihookapi.hook.factory.configs
-import com.highcapable.yukihookapi.hook.factory.encase
-import com.highcapable.yukihookapi.hook.xposed.proxy.IYukiHookXposedInit
+import com.highcapable.yukihookapi.hook.xposed.proxy.YukiHookXposedModule
 
 @InjectYukiHookWithXposed
-object HookEntry : IYukiHookXposedInit {
+class HookEntry : YukiHookXposedModule() {
 
     override fun onInit() = configs {
-        isDebug = true
+        isDebug = BuildConfig.DEBUG
     }
 
     override fun onHook() = encase {
-        // Yahan aapke hooks aayenge (e.g. loadApp(name = "com.android.systemui") { ... })
+        // Yahan aapka main hook logic aayega
+        // Example:
+        // loadApp(name = "com.android.systemui") {
+        //     ...
+        // }
     }
 }
