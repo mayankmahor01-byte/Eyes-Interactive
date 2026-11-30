@@ -14,6 +14,8 @@ jobs:
           java-version: '17'
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
       - name: Setup Gradle 8.11.1
         uses: gradle/actions/setup-gradle@v4
         with:
