@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Eyes Interactive</string>
+    <string name="xposed_description">Apple x OnePlus Liquid Glass Dynamic Island, SystemUI heads-up replacement &amp; 60fps Live Home-Screen App Icon by Mayank.</string>
+    <string name="studio_tagline">Apple × OnePlus Liquid Glass Edition • by Mayank</string>
+    <string name="accessibility_service_description">Fallback context listener for Eyes Interactive Dynamic Island when LSPosed hooks are inactive.</string>
+    <string name="widget_clock_description">1x1 Live Analog Clock fallback widget for Eyes Interactive.</string>
+</resources>

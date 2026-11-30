@@ -1,0 +1,11 @@
+<resources>
+    <string-array name="xposed_scope">
+        <item>com.android.systemui</item>
+        <item>com.android.launcher3</item>
+        <item>com.oneplus.launcher</item>
+        <item>com.oppo.launcher</item>
+        <item>com.oplus.launcher</item>
+        <item>com.google.android.apps.nexuslauncher</item>
+        <item>app.lawnchair</item>
+    </string-array>
+</resources>
